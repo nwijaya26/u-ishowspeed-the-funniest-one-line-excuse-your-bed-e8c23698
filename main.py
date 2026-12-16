@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I wrapped you in a warm blanket cocoon, pillow under your chin, "
-    "alarm snoozed twice: emerge now and you're not a butterfly, "
-    "you're a moth with a Monday."
+    "I'd let you up, but the sleep-paralysis demon is sitting on your "
+    "warm duvet, hugging the pillow, asking for five more minutes "
+    "— and he's still less scary than Monday."
 )
 
 
