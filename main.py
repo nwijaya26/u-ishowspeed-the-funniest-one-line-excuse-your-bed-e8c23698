@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "I counted 99 sheep over my headboard at 3:47 a.m.; 98 landed, "
-    "so nobody gets up until sheep 99 turns up."
+    "I wrapped you in a warm blanket cocoon, pillow under your chin, "
+    "alarm snoozed twice: emerge now and you're not a butterfly, "
+    "you're a moth with a Monday."
 )
 
 
