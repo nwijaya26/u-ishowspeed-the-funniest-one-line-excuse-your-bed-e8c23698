@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Ninety-nine sheep jumped over my headboard last night and only "
-    "ninety-eight landed — nobody gets up until we find the missing one."
+    "I counted 99 sheep over my headboard at 2:47 a.m.; 98 landed, "
+    "so nobody gets up until we find the missing one."
 )
 
 
